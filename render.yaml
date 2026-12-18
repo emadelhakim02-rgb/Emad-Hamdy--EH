@@ -1,0 +1,15 @@
+# Render Blueprint — نشر سنترال الحكيم (سيرفر الاستضافة + المزامنة التلقائية)
+# الاستخدام: ارفع هذا الملف مع serve.js و hakim-central.html و package.json في مستودع GitHub
+# ثم من لوحة Render:  New → Blueprint → اختر المستودع → Apply
+#
+# ملاحظة: الخطة المجانية (free) لا تدعم القرص الدائم ولا تبقى مستيقظة 24/7 —
+# للتفاصيل وخطوات الترقية إلى Starter + قرص دائم راجع RENDER.md
+services:
+  - type: web
+    name: hakim-central
+    runtime: node
+    region: frankfurt
+    plan: free
+    buildCommand: echo no-build-needed
+    startCommand: node serve.js
+    healthCheckPath: /api/health

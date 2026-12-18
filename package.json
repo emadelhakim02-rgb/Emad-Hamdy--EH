@@ -1,0 +1,8 @@
+{
+  "name": "hakim-central",
+  "private": true,
+  "version": "1.0.0",
+  "description": "سنترال الحكيم — سيرفر الاستضافة + المزامنة التلقائية بين الأجهزة",
+  "scripts": { "start": "node serve.js" },
+  "engines": { "node": ">=18" }
+}
